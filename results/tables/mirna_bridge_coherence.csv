@@ -1,0 +1,6 @@
+"miRNA","target_gene","in_pain_signature","miRNA_facet_OA","miRNA_knee_OA","target_knee_OA"
+"miR-181a-5p","SFRP1","UP","UP (logFC=2.15, p=0.001)","DOWN (logFC=-1.35, p=0.015)","logFC=-0.54, p=0.601"
+"miR-181a-5p","IGF1","UP","UP (logFC=2.15, p=0.001)","DOWN (logFC=-1.35, p=0.015)","logFC=-0.97, p=0.122"
+"miR-181a-5p","DUSP4","UP","UP (logFC=2.15, p=0.001)","DOWN (logFC=-1.35, p=0.015)","logFC=1.18, p=0.169"
+"miR-181a-5p","ABCC9","UP","UP (logFC=2.15, p=0.001)","DOWN (logFC=-1.35, p=0.015)","logFC=0.90, p=0.038"
+"miR-4454","CPE","UP","UP (logFC=2.25, p=1.1e-4)","NS (p=0.55)","logFC=-2.11, p=0.003"

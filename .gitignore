@@ -1,0 +1,72 @@
+# Data - raw (too large)
+data/raw/
+
+# Data - processed (regenerable from scripts)
+data/processed/*.rds
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+renv/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Figures and PDFs (regenerable from scripts)
+results/figures/
+results/logs/
+
+# Archived/debug
+scripts/_archive/
+scripts/_debug/
+results/tables/_archive/
+
+# Internal docs (not for repo)
+docs/
+CHECKLIST.md
+RESULTADOS*.md
+CITATION.cff
+Dockerfile
+
+# Generated binary files (regenerable via quarto render)
+*.docx
+*.pdf
+*.zip
+
+# Previous submissions (superseded)
+submission/
+submission_ART/
+
+# Old CSL files (from previous journal targets)
+elsevier-vancouver.csl
+submission_ART/springer-vancouver-brackets.csl
+
+# PLOS ONE generated binaries (regenerable via quarto render)
+submission_PLOS/*.docx
+submission_PLOS/reference_linenumbers.docx
+
+# Tese docs (separate from manuscript)
+tese/
+
+# Temp
+*.tmp
+*.bak
+~$*
+
+# --- Added 2026-06-09: keep internal review material OUT of the public repo ---
+# Manuscript revision working files (drafts, response letter, cover letter, internal review notes)
+revision/
+# Validation internal reports & regenerable outputs (the .R code + README ARE committed; these are not)
+scripts/_gate/GATE_REPORT.md
+scripts/_gate/VALIDATION_REPORT.md
+scripts/_gate/*.log
+scripts/_gate/*.rds
+scripts/_gate/*.csv
+scripts/_gate/*.png
+
+submission_PLOS/
+

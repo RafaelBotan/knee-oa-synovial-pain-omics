@@ -1,0 +1,4 @@
+"sample","condition","pain_status","n_cells"
+"EndStage_OA_painful","endstage_OA_painful","painful",1392
+"Early_OA_painful","early_OA_painful","painful",1583
+"Early_OA_nonpainful","non_painful","non_painful",1111

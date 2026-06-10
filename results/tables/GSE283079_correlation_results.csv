@@ -1,0 +1,5 @@
+"comparison","rho","p_value","ci_lower","ci_upper","method"
+"pain_UP ~ fibrotic",0.187902187902188,0.27132981022269,-0.196906362348689,0.542678593818432,"Spearman"
+"pain_UP ~ inflammatory",-0.556499356499357,0.000524562847065855,-0.751335498250811,-0.276742025966535,"Spearman"
+"pain_UP ~ fibrotic | inflammatory",0.335109066846847,0.0457295006658444,NA,NA,"Partial (rank-based)"
+"pain_UP ~ inflammatory | fibrotic",-0.603973625151934,9.60793511230667e-05,NA,NA,"Partial (rank-based)"
