@@ -29,7 +29,6 @@ results/tables/_archive/
 docs/
 CHECKLIST.md
 RESULTADOS*.md
-CITATION.cff
 Dockerfile
 
 # Generated binary files (regenerable via quarto render)

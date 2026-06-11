@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated article (and, if relevant, this software)."
+title: "knee-oa-synovial-pain-omics: analysis code for an EMT-like synovial stromal-remodeling transcriptomic axis associated with knee osteoarthritis pain"
+abstract: "Reproducible analysis code for a multi-dataset transcriptomic reanalysis identifying an epithelial-mesenchymal transition (EMT)-like synovial stromal-remodeling axis associated with knee osteoarthritis pain (exploratory discovery with independent spatial corroboration)."
+type: software
+authors:
+  - family-names: "de Paula Ferreira"
+    given-names: "Diovanni"
+    orcid: "https://orcid.org/0000-0001-6851-6204"
+    affiliation: "Universidade de Brasília"
+  - family-names: "de Negreiros Botan"
+    given-names: "Rafael"
+    orcid: "https://orcid.org/0000-0002-7290-5824"
+    affiliation: "Universidade de Brasília"
+  - family-names: "Martins"
+    given-names: "Wagner R."
+    orcid: "https://orcid.org/0000-0002-0709-7373"
+    affiliation: "Universidade de Brasília"
+  - family-names: "Kessler"
+    given-names: "Iruena M."
+    orcid: "https://orcid.org/0000-0002-0224-3765"
+    affiliation: "Universidade de Brasília"
+license: MIT
+repository-code: "https://github.com/RafaelBotan/knee-oa-synovial-pain-omics"
+version: "v1.0.0"
+date-released: "2026-06-10"
+keywords:
+  - osteoarthritis
+  - knee
+  - synovium
+  - pain
+  - transcriptomics
+  - epithelial-mesenchymal transition
+  - bioinformatics
+  - RNA-seq
+  - spatial transcriptomics
+preferred-citation:
+  type: article
+  title: "An epithelial–mesenchymal transition-like synovial stromal-remodeling axis associated with knee osteoarthritis pain: exploratory transcriptomic discovery with independent spatial corroboration"
+  authors:
+    - family-names: "de Paula Ferreira"
+      given-names: "Diovanni"
+      orcid: "https://orcid.org/0000-0001-6851-6204"
+    - family-names: "de Negreiros Botan"
+      given-names: "Rafael"
+      orcid: "https://orcid.org/0000-0002-7290-5824"
+    - family-names: "Martins"
+      given-names: "Wagner R."
+      orcid: "https://orcid.org/0000-0002-0709-7373"
+    - family-names: "Kessler"
+      given-names: "Iruena M."
+      orcid: "https://orcid.org/0000-0002-0224-3765"
+  journal: "PLOS ONE"
+  year: 2026
+  status: "submitted"
