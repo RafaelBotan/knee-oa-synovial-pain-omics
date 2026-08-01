@@ -1,0 +1,39 @@
+[1] 3
+
+######## universe >=5% : 14600 genes ########
+
+-- EMT : WITHIN-PATIENT sublining-minus-(lining,perivascular) --
+   more: mean +0.053 (sd 0.192) | less: mean -0.056 (sd 0.265)
+   difference +0.109 | Welch t p=0.1944 | Wilcoxon p=0.1835 (HL +0.097 [-0.063,0.236]) | Cliff d=+0.281
+   patient-label permutation: one-sided p=0.09870 | two-sided p=0.19609 (B=20000)
+   sublining > own other compartments overall: mean delta -0.002, one-sample p=0.969
+
+   -- Q3: leave-one-patient-out with p RECOMPUTED --
+      LOO one-sided p: median 0.1040 | range [0.0482, 0.1857] | all < 0.05: FALSE
+      worst patient: 303 (p=0.1857)
+
+-- pain_UP : WITHIN-PATIENT sublining-minus-(lining,perivascular) --
+   more: mean +0.236 (sd 0.306) | less: mean +0.305 (sd 0.376)
+   difference -0.068 | Welch t p=0.5765 | Wilcoxon p=0.6689 (HL -0.070 [-0.323,0.198]) | Cliff d=-0.094
+   patient-label permutation: one-sided p=0.71406 | two-sided p=0.56732 (B=20000)
+   sublining > own other compartments overall: mean delta +0.271, one-sample p=8.59e-05
+
+######## universe >=10% : 10997 genes ########
+
+-- EMT : WITHIN-PATIENT sublining-minus-(lining,perivascular) --
+   more: mean +0.044 (sd 0.196) | less: mean -0.063 (sd 0.280)
+   difference +0.107 | Welch t p=0.2211 | Wilcoxon p=0.2099 (HL +0.088 [-0.077,0.233]) | Cliff d=+0.266
+   patient-label permutation: one-sided p=0.11014 | two-sided p=0.21939 (B=20000)
+   sublining > own other compartments overall: mean delta -0.009, one-sample p=0.833
+
+   -- Q3: leave-one-patient-out with p RECOMPUTED --
+      LOO one-sided p: median 0.1190 | range [0.0532, 0.2162] | all < 0.05: FALSE
+      worst patient: 274 (p=0.2162)
+
+-- pain_UP : WITHIN-PATIENT sublining-minus-(lining,perivascular) --
+   more: mean +0.196 (sd 0.293) | less: mean +0.283 (sd 0.394)
+   difference -0.087 | Welch t p=0.4843 | Wilcoxon p=0.5641 (HL -0.091 [-0.387,0.182]) | Cliff d=-0.125
+   patient-label permutation: one-sided p=0.75921 | two-sided p=0.47793 (B=20000)
+   sublining > own other compartments overall: mean delta +0.240, one-sample p=0.000436
+
+DONE paired_within_patient

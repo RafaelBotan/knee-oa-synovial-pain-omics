@@ -1,0 +1,10 @@
+checking against Table 2:
+  ok  Sublining     0.05  Permutation, unadjusted                p=0.00060
+  ok  Sublining     0.05  Permutation, adjusted (age + nuclei)   p=0.00170
+  ok  Perivascular  0.05  Permutation, unadjusted                p=0.03710
+  ok  Perivascular  0.05  Permutation, adjusted (age + nuclei)   p=0.69383
+  ok  Sublining     0.1   Permutation, adjusted (age + nuclei)   p=0.00090
+  ok  Sublining     0.05  CAMERA (competitive)                   p=0.00340
+  ok  Perivascular  0.05  Permutation, unadjusted                p=0.04590
+  ok  Sublining     0.05  Permutation, adjusted (age + nuclei)   p=0.11969
+salvo revision2/Fig2_B_C.png

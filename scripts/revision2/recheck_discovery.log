@@ -1,0 +1,19 @@
+cols: baseMean, log2FoldChange, lfcSE, pvalue, padj, gene_id, gene_symbol 
+rows: 16274 
+  |                                                                              |                                                                      |   0%  |                                                                              |==============                                                        |  20%  |                                                                              |============================                                          |  40%  |                                                                              |==========================================                            |  60%  |                                                                              |========================================================              |  80%  |                                                                              |======================================================================| 100%
+
+
+== ranking: apeglm_lfc_over_se   (n genes 16226) ==
+   EMT: NES=1.8848  pval=4.470e-05  padj=0.00223  size=188
+   Hallmark sets with padj<0.05: 1 ; EMT rank by pval: 1
+  |                                                                              |                                                                      |   0%  |                                                                              |=======================                                               |  33%  |                                                                              |===============================================                       |  67%  |                                                                              |======================================================================| 100%
+
+
+== ranking: lfc_only             (n genes 16226) ==
+   EMT: NES=0.9505  pval=7.869e-01  padj=0.94838  size=188
+   Hallmark sets with padj<0.05: 0 ; EMT rank by pval: 39
+
+Deposited table for comparison:
+   NES=1.8556 padj=0.00274 size=188
+
+Manuscript v3 (submitted) states: NES = 1.885, padj = 0.0022

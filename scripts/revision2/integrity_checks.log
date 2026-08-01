@@ -1,0 +1,91 @@
+[1] 3
+############ A. PAIN-LABEL ASSIGNMENT — INDEPENDENT VERIFICATION ############
+Group-like columns present in SegmentProperties:
+  Group_1    : 1=48 | 2=48
+  Group_2    : 1=48 | 2=48
+  Group      : 1=48 | 2=48
+  Group_3    : 1=48 | 2=48
+
+  cross-tab Group_1 x pain(series):
+   pain_series
+    less more
+  1    0   48
+  2   48    0
+  -> concordance under best mapping: 96/96 (100.0%)
+
+  cross-tab Group_2 x pain(series):
+   pain_series
+    less more
+  1    0   48
+  2   48    0
+  -> concordance under best mapping: 96/96 (100.0%)
+
+  cross-tab Group x pain(series):
+   pain_series
+    less more
+  1    0   48
+  2   48    0
+  -> concordance under best mapping: 96/96 (100.0%)
+
+  cross-tab Group_3 x pain(series):
+   pain_series
+    less more
+  1    0   48
+  2   48    0
+  -> concordance under best mapping: 96/96 (100.0%)
+
+Per-patient consistency (each patient must have ONE pain status across its ROIs):
+  patients with MIXED pain labels across ROIs: 0 (none - OK)
+  patients: 32 | ROIs per patient: 3 ROIs x32
+  pain x compartment:
+           
+pain_series lining sub_int vessel
+       less     16      16     16
+       more     16      16     16
+
+############ B. JOIN INTEGRITY ############
+  colnames(M) == SegmentProperties$SegmentDisplayName : TRUE
+  decon prop colnames identical to colnames(M)        : TRUE
+  decon$pain identical to pain(series)                : TRUE
+  decon$comp identical to seg$ROI_Type                : TRUE
+
+############ C. STATISTIC vs NULL — attribution of the divergence ############
+
+-- universe >=5% (14600 genes), EMT n=184 --
+   sub_int  Spearman(Welch-t, moderated-t)=0.9982 | EMT mean-rank: Welch=10606 moderated=10663 (diff 0.54%)
+   vessel   Spearman(Welch-t, moderated-t)=0.9979 | EMT mean-rank: Welch=9688 moderated=9786 (diff 1.01%)
+   lining   Spearman(Welch-t, moderated-t)=0.9979 | EMT mean-rank: Welch=8802 moderated=8804 (diff 0.02%)
+
+-- universe >=10% (10997 genes), EMT n=169 --
+   sub_int  Spearman(Welch-t, moderated-t)=0.9985 | EMT mean-rank: Welch=8075 moderated=8121 (diff 0.56%)
+   vessel   Spearman(Welch-t, moderated-t)=0.9981 | EMT mean-rank: Welch=7303 moderated=7388 (diff 1.17%)
+   lining   Spearman(Welch-t, moderated-t)=0.9982 | EMT mean-rank: Welch=6496 moderated=6510 (diff 0.23%)
+
+  If Spearman ~1 and the mean-ranks coincide, the statistic is NOT what drives the
+  CAMERA-vs-permutation divergence; the difference is the NULL (parametric VIF vs exact).
+
+############ D. MONTE CARLO ERROR of the permutation p (B=10000) ############
+      0 exceedances/10000 -> p_hat=0.00010 | exact 95% CI [0.000000, 0.000369]
+      1 exceedances/10000 -> p_hat=0.00020 | exact 95% CI [0.000003, 0.000557]
+      5 exceedances/10000 -> p_hat=0.00060 | exact 95% CI [0.000162, 0.001166]
+     50 exceedances/10000 -> p_hat=0.00510 | exact 95% CI [0.003713, 0.006587]
+
+############ E. OVERLAP among surviving Hallmark sets ############
+  pairwise Jaccard / shared genes:
+    EPITHELIAL_MESENCHYMAL_TRANSITION x COAGULATION                shared= 18  Jaccard=0.056
+    EPITHELIAL_MESENCHYMAL_TRANSITION x UV_RESPONSE_DN             shared= 20  Jaccard=0.062
+    EPITHELIAL_MESENCHYMAL_TRANSITION x HYPOXIA                    shared= 18  Jaccard=0.047
+    EPITHELIAL_MESENCHYMAL_TRANSITION x PEROXISOME                 shared=  1  Jaccard=0.003
+    EPITHELIAL_MESENCHYMAL_TRANSITION x HEDGEHOG_SIGNALING         shared=  3  Jaccard=0.013
+    COAGULATION                x UV_RESPONSE_DN             shared=  4  Jaccard=0.014
+    COAGULATION                x HYPOXIA                    shared=  5  Jaccard=0.015
+    COAGULATION                x PEROXISOME                 shared=  0  Jaccard=0.000
+    COAGULATION                x HEDGEHOG_SIGNALING         shared=  1  Jaccard=0.006
+    UV_RESPONSE_DN             x HYPOXIA                    shared= 15  Jaccard=0.046
+    UV_RESPONSE_DN             x PEROXISOME                 shared=  2  Jaccard=0.008
+    UV_RESPONSE_DN             x HEDGEHOG_SIGNALING         shared=  2  Jaccard=0.011
+    HYPOXIA                    x PEROXISOME                 shared=  2  Jaccard=0.007
+    HYPOXIA                    x HEDGEHOG_SIGNALING         shared=  3  Jaccard=0.013
+    PEROXISOME                 x HEDGEHOG_SIGNALING         shared=  0  Jaccard=0.000
+
+DONE integrity_checks.

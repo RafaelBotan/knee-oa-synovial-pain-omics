@@ -1,0 +1,60 @@
+[1] 3
+
+=========================================================
+UNIVERSE >=5% detected above LOQ : 14600 genes | 50 Hallmark sets | pain_UP 28 genes
+=========================================================
+
+[Q1] Patient-label permutation, ALL 50 Hallmark sets x 3 compartments, B=10000
+   sub_int done
+   lining done
+   vessel done
+
+   Top 10 (permutation p, BH over 150):
+     sub_int  UV_RESPONSE_DN                                 p=0.00010 q=0.0150 << q<0.05
+     sub_int  COAGULATION                                    p=0.00040 q=0.0250 << q<0.05
+     sub_int  EPITHELIAL_MESENCHYMAL_TRANSITION              p=0.00050 q=0.0250 << q<0.05
+     lining   PEROXISOME                                     p=0.00090 q=0.0337 << q<0.05
+     lining   HYPOXIA                                        p=0.00120 q=0.0360 << q<0.05
+     vessel   UV_RESPONSE_DN                                 p=0.00350 q=0.0750 
+     sub_int  APICAL_JUNCTION                                p=0.00350 q=0.0750 
+     lining   UV_RESPONSE_DN                                 p=0.00440 q=0.0825 
+     lining   GLYCOLYSIS                                     p=0.00500 q=0.0833 
+     sub_int  HYPOXIA                                        p=0.00610 q=0.0865 
+   >>> EMT: sub_int p=0.00050 q=0.0250 | vessel p=0.03570 q=0.1299 | lining p=0.05569 q=0.1519 
+   sets with q<0.05 in the 150-test family: 5
+
+[Q2] A PRIORI discovery signature (pain_UP, 28 genes) x 3 compartments
+   sub_int  CAMERA p=0.2494 q3=0.3741 (Up) | Wilcoxon p=0.445 | Cliff d=+0.164 | HL=+0.111 (-0.195,0.355) | perm p=0.14049 q3=0.2107 
+   lining   CAMERA p=0.7521 q3=0.7521 (Up) | Wilcoxon p=0.9852 | Cliff d=-0.008 | HL=-0.002 (-0.203,0.188) | perm p=0.39826 q3=0.3983 
+   vessel   CAMERA p=0.002596 q3=0.007789 (Up) | Wilcoxon p=0.004484 | Cliff d=+0.578 | HL=+0.380 (0.170,0.563) | perm p=0.04370 q3=0.1311 
+
+=========================================================
+UNIVERSE >=10% detected above LOQ : 10997 genes | 50 Hallmark sets | pain_UP 24 genes
+=========================================================
+
+[Q1] Patient-label permutation, ALL 50 Hallmark sets x 3 compartments, B=10000
+   sub_int done
+   lining done
+   vessel done
+
+   Top 10 (permutation p, BH over 150):
+     sub_int  EPITHELIAL_MESENCHYMAL_TRANSITION              p=0.00010 q=0.0075 << q<0.05
+     sub_int  COAGULATION                                    p=0.00010 q=0.0075 << q<0.05
+     sub_int  UV_RESPONSE_DN                                 p=0.00050 q=0.0250 << q<0.05
+     lining   PEROXISOME                                     p=0.00080 q=0.0300 << q<0.05
+     lining   HYPOXIA                                        p=0.00160 q=0.0425 << q<0.05
+     vessel   HEDGEHOG_SIGNALING                             p=0.00170 q=0.0425 << q<0.05
+     lining   TGF_BETA_SIGNALING                             p=0.00280 q=0.0600 
+     vessel   UV_RESPONSE_DN                                 p=0.00420 q=0.0645 
+     sub_int  APICAL_JUNCTION                                p=0.00420 q=0.0645 
+     sub_int  MYOGENESIS                                     p=0.00430 q=0.0645 
+   >>> EMT: sub_int p=0.00010 q=0.0075 | vessel p=0.04220 q=0.1382 | lining p=0.07269 q=0.1755 
+   sets with q<0.05 in the 150-test family: 6
+
+[Q2] A PRIORI discovery signature (pain_UP, 24 genes) x 3 compartments
+   sub_int  CAMERA p=0.3787 q3=0.5681 (Up) | Wilcoxon p=0.5391 | Cliff d=+0.133 | HL=+0.072 (-0.212,0.334) | perm p=0.22648 q3=0.3397 
+   lining   CAMERA p=0.8564 q3=0.8564 (Down) | Wilcoxon p=0.8965 | Cliff d=-0.031 | HL=-0.022 (-0.248,0.160) | perm p=0.58164 q3=0.5816 
+   vessel   CAMERA p=0.003433 q3=0.0103 (Up) | Wilcoxon p=0.0009046 | Cliff d=+0.664 | HL=+0.416 (0.181,0.629) | perm p=0.04810 q3=0.1443 
+
+Saved: permutation_all_hallmarks.csv, discovery_signature_corrected.csv
+DONE.

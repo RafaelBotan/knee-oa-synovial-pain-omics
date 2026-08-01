@@ -1,0 +1,23 @@
+[1] 3
+################ DESIGN ################
+      comp
+pain   lining sub_int vessel
+  less     16      16     16
+  more     16      16     16
+
+Age band x pain (patient level):
+   
+    less more
+  1    0    5
+  2    3    7
+  3   13    4
+
+AOINucleiCount: 96 ROIs, min=0 (zeros: 1)
+
+######## universe >=5% : 14600 genes | EMT 184 | pain_UP 28 ########
+  EMT      sub_int  none  p1=0.00060 [0.00027,0.00098]  p2=0.00085
+  EMT      sub_int  age   p1=0.00230 [0.00164,0.00301]  p2=0.00425
+  EMT      sub_int  nuc   p1=0.00015 [0.00001,0.00036]  p2=0.00015
+  EMT      sub_int  both  p1=0.00110 [0.00065,0.00160]  p2=0.00185
+  EMT      lining   none  p1=0.05805 [0.05480,0.06133]  p2=0.11914
+  EMT      lining   age   p1=0.35858 [0.35190,0.36524]  p2=0.71941

@@ -1,0 +1,72 @@
+[1] 3
+msigdbr 26.1.0 | R 4.5.3
+
+######## universe >=5% : 14600 genes | EMT 184 | pain_UP 28 ########
+  sub_int  none  | EMT p1=0.00060 p2=0.00080 | pain_UP p1=0.14809 p2=0.28417
+  sub_int  age   | EMT p1=0.00200 p2=0.00510 | pain_UP p1=0.11529 p2=0.23158
+  sub_int  nuc   | EMT p1=0.00010 p2=0.00010 | pain_UP p1=0.14879 p2=0.29287
+  sub_int  both  | EMT p1=0.00170 p2=0.00270 | pain_UP p1=0.11969 p2=0.24408
+  lining   none  | EMT p1=0.06109 p2=0.12849 | pain_UP p1=0.40526 p2=0.80512
+  lining   age   | EMT p1=0.35896 p2=0.71163 | pain_UP p1=0.34967 p2=0.69043
+  lining   nuc   | EMT p1=0.08519 p2=0.16398 | pain_UP p1=0.45665 p2=0.90801
+  lining   both  | EMT p1=0.47995 p2=0.95800 | pain_UP p1=0.43556 p2=0.87081
+  vessel   none  | EMT p1=0.03710 p2=0.07819 | pain_UP p1=0.04590 p2=0.08939
+  vessel   age   | EMT p1=0.17708 p2=0.35626 | pain_UP p1=0.16788 p2=0.33897
+  vessel   nuc   | EMT p1=0.23368 p2=0.45895 | pain_UP p1=0.06279 p2=0.12139
+  vessel   both  | EMT p1=0.69383 p2=0.60714 | pain_UP p1=0.42666 p2=0.85631
+
+######## universe >=10% : 10997 genes | EMT 169 | pain_UP 24 ########
+  sub_int  none  | EMT p1=0.00030 p2=0.00070 | pain_UP p1=0.22328 p2=0.44366
+  sub_int  age   | EMT p1=0.00070 p2=0.00190 | pain_UP p1=0.15818 p2=0.32207
+  sub_int  nuc   | EMT p1=0.00030 p2=0.00050 | pain_UP p1=0.21048 p2=0.42516
+  sub_int  both  | EMT p1=0.00090 p2=0.00170 | pain_UP p1=0.16338 p2=0.32097
+  lining   none  | EMT p1=0.06969 p2=0.14779 | pain_UP p1=0.58064 p2=0.84322
+  lining   age   | EMT p1=0.36356 p2=0.72523 | pain_UP p1=0.30807 p2=0.61804
+  lining   nuc   | EMT p1=0.10949 p2=0.21598 | pain_UP p1=0.65843 p2=0.68733
+  lining   both  | EMT p1=0.53895 p2=0.92851 | pain_UP p1=0.43766 p2=0.87841
+  vessel   none  | EMT p1=0.03950 p2=0.08189 | pain_UP p1=0.04820 p2=0.09259
+  vessel   age   | EMT p1=0.18938 p2=0.38886 | pain_UP p1=0.14329 p2=0.28477
+  vessel   nuc   | EMT p1=0.24138 p2=0.48705 | pain_UP p1=0.06399 p2=0.13129
+  vessel   both  | EMT p1=0.71363 p2=0.57184 | pain_UP p1=0.40196 p2=0.80972
+
+################ TARGETED FAMILY: 2 hypotheses x 3 compartments, Holm ################
+
+-- detection >=5% (adjusted for age + log nuclei) --
+   EMT      sub_int  p_one=0.00170  MC95%[0.00091,0.00260]  Holm=0.0102  Bonf=0.0102 << SIGNIFICANT
+   pain_UP  sub_int  p_one=0.11969  MC95%[0.11330,0.12612]  Holm=0.5984  Bonf=0.7181 
+   pain_UP  vessel   p_one=0.42666  MC95%[0.41688,0.43636]  Holm=1.0000  Bonf=1.0000 
+   pain_UP  lining   p_one=0.43556  MC95%[0.42575,0.44529]  Holm=1.0000  Bonf=1.0000 
+   EMT      lining   p_one=0.47995  MC95%[0.47007,0.48975]  Holm=1.0000  Bonf=1.0000 
+   EMT      vessel   p_one=0.69383  MC95%[0.68466,0.70283]  Holm=1.0000  Bonf=1.0000 
+
+-- detection >=10% (adjusted for age + log nuclei) --
+   EMT      sub_int  p_one=0.00090  MC95%[0.00035,0.00158]  Holm=0.0054  Bonf=0.0054 << SIGNIFICANT
+   pain_UP  sub_int  p_one=0.16338  MC95%[0.15610,0.17069]  Holm=0.8169  Bonf=0.9803 
+   pain_UP  vessel   p_one=0.40196  MC95%[0.39227,0.41159]  Holm=1.0000  Bonf=1.0000 
+   pain_UP  lining   p_one=0.43766  MC95%[0.42785,0.44739]  Holm=1.0000  Bonf=1.0000 
+   EMT      lining   p_one=0.53895  MC95%[0.52907,0.54871]  Holm=1.0000  Bonf=1.0000 
+   EMT      vessel   p_one=0.71363  MC95%[0.70463,0.72245]  Holm=1.0000  Bonf=1.0000 
+
+################ FOUR-MODEL DECOMPOSITION (what each covariate does) ################
+
+-- EMT, detection >=5% --
+   sub_int  none=0.00060  age-only=0.00200  nuclei-only=0.00010  both=0.00170
+   lining   none=0.06109  age-only=0.35896  nuclei-only=0.08519  both=0.47995
+   vessel   none=0.03710  age-only=0.17708  nuclei-only=0.23368  both=0.69383
+
+-- EMT, detection >=10% --
+   sub_int  none=0.00030  age-only=0.00070  nuclei-only=0.00030  both=0.00090
+   lining   none=0.06969  age-only=0.36356  nuclei-only=0.10949  both=0.53895
+   vessel   none=0.03950  age-only=0.18938  nuclei-only=0.24138  both=0.71363
+
+-- pain_UP, detection >=5% --
+   sub_int  none=0.14809  age-only=0.11529  nuclei-only=0.14879  both=0.11969
+   lining   none=0.40526  age-only=0.34967  nuclei-only=0.45665  both=0.43556
+   vessel   none=0.04590  age-only=0.16788  nuclei-only=0.06279  both=0.42666
+
+-- pain_UP, detection >=10% --
+   sub_int  none=0.22328  age-only=0.15818  nuclei-only=0.21048  both=0.16338
+   lining   none=0.58064  age-only=0.30807  nuclei-only=0.65843  both=0.43766
+   vessel   none=0.04820  age-only=0.14329  nuclei-only=0.06399  both=0.40196
+
+DONE final_fast

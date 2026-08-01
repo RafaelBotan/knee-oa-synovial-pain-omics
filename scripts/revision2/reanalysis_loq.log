@@ -1,0 +1,121 @@
+[1] 3
+=============================================================
+REANALYSIS WITH LOQ DETECTION FILTER — post hoc protocol
+=============================================================
+
+Loaded: 18695 targets x 96 ROIs
+      comp
+pain   lining sub_int vessel
+  less     16      16     16
+  more     16      16     16
+
+--- LOQ / NormalizationFactor scale validation ---
+LOQ  : range [1.93, 24.4] median 6.89 | finite 96/96
+NF   : range [0.202, 3.34] median 0.954
+integrality: Q3 as-is=0.0000 | /NF=0.9999 | *NF=0.0000
+CV of NF*Q3(reconstructed): /NF=0.00000 | *NF=1.15527  (near 0 confirms direction)
+=> using raw = normalized / NormalizationFactor
+
+--- Detection above LOQ ---
+median per-ROI genes detected: 4584
+  genes detected in >=  1% of ROIs:  18242 / 18695 (97.6%)
+  genes detected in >=  5% of ROIs:  14600 / 18695 (78.1%)
+  genes detected in >= 10% of ROIs:  10997 / 18695 (58.8%)
+  genes detected in >= 20% of ROIs:   7362 / 18695 (39.4%)
+  genes detected in >= 50% of ROIs:   2940 / 18695 (15.7%)
+
+=============================================================
+UNIVERSE: genes detected above LOQ in >= 5% of ROIs  -> 14600 genes
+=============================================================
+Hallmark sets testable: 50/50 | EMT genes: 184 | discovery pain_UP genes: 28/35
+
+--- CAMERA family = 150 tests (50 sets x 3 compartments), BH over the family ---
+Top 12 by raw p:
+  sub_int  EPITHELIAL_MESENCHYMAL_TRANSITION                    n=184 Up    p=0.0034  q=0.414
+  sub_int  COAGULATION                                          n=110 Up    p=0.00552  q=0.414
+  sub_int  UV_RESPONSE_DN                                       n=132 Up    p=0.0122  q=0.549
+  vessel   ANGIOGENESIS                                         n= 32 Up    p=0.0163  q=0.549
+  vessel   EPITHELIAL_MESENCHYMAL_TRANSITION                    n=184 Up    p=0.0192  q=0.549
+  vessel   HEDGEHOG_SIGNALING                                   n= 26 Up    p=0.0223  q=0.549
+  vessel   UV_RESPONSE_DN                                       n=132 Up    p=0.0264  q=0.549
+  sub_int  TGF_BETA_SIGNALING                                   n= 52 Up    p=0.0293  q=0.549
+  lining   TGF_BETA_SIGNALING                                   n= 52 Up    p=0.0372  q=0.573
+  lining   PEROXISOME                                           n= 91 Up    p=0.0384  q=0.573
+  sub_int  ANGIOGENESIS                                         n= 32 Up    p=0.0474  q=0.573
+  lining   HYPOXIA                                              n=181 Up    p=0.0503  q=0.573
+
+  >>> EMT by compartment (family-BH):
+      sub_int  Up    p=0.003404  q_family=0.4143  does NOT survive q<0.05
+      vessel   Up    p=0.01917  q_family=0.5493  does NOT survive q<0.05
+      lining   Up    p=0.1632  q_family=0.601  does NOT survive q<0.05
+
+  sets surviving q<0.05 per compartment: lining=0 | sub_int=0 | vessel=0 
+
+--- Discovery pain_UP 35-gene signature (secondary) ---
+  sub_int  CAMERA p=0.2494 (Up) | module-score Wilcoxon p=0.445
+  lining   CAMERA p=0.7521 (Up) | module-score Wilcoxon p=0.9852
+  vessel   CAMERA p=0.002596 (Up) | module-score Wilcoxon p=0.004484
+
+--- Patient-label permutation, EMT mean-rank (B=2000) ---
+  sub_int  obs=10606 null=7353 (sd 1285) one-sided p=0.0015
+  lining   obs=8802 null=7298 (sd 969) one-sided p=0.0610
+  vessel   obs=9688 null=7276 (sd 1352) one-sided p=0.0345
+
+=============================================================
+UNIVERSE: genes detected above LOQ in >= 10% of ROIs  -> 10997 genes
+=============================================================
+Hallmark sets testable: 50/50 | EMT genes: 169 | discovery pain_UP genes: 24/35
+
+--- CAMERA family = 150 tests (50 sets x 3 compartments), BH over the family ---
+Top 12 by raw p:
+  sub_int  EPITHELIAL_MESENCHYMAL_TRANSITION                    n=169 Up    p=0.00613  q=0.49
+  vessel   HEDGEHOG_SIGNALING                                   n= 19 Up    p=0.00654  q=0.49
+  sub_int  COAGULATION                                          n= 87 Up    p=0.0112  q=0.559
+  sub_int  UV_RESPONSE_DN                                       n=119 Up    p=0.0217  q=0.812
+  sub_int  MYOGENESIS                                           n=134 Up    p=0.0305  q=0.851
+  vessel   EPITHELIAL_MESENCHYMAL_TRANSITION                    n=169 Up    p=0.0386  q=0.851
+  sub_int  TGF_BETA_SIGNALING                                   n= 50 Up    p=0.0409  q=0.851
+  vessel   UV_RESPONSE_DN                                       n=119 Up    p=0.051  q=0.851
+  vessel   ANGIOGENESIS                                         n= 28 Up    p=0.0545  q=0.851
+  sub_int  ANGIOGENESIS                                         n= 28 Up    p=0.0662  q=0.851
+  lining   TGF_BETA_SIGNALING                                   n= 50 Up    p=0.0694  q=0.851
+  lining   PEROXISOME                                           n= 78 Up    p=0.0729  q=0.851
+
+  >>> EMT by compartment (family-BH):
+      sub_int  Up    p=0.006129  q_family=0.4902  does NOT survive q<0.05
+      vessel   Up    p=0.03856  q_family=0.8511  does NOT survive q<0.05
+      lining   Up    p=0.2829  q_family=0.8511  does NOT survive q<0.05
+
+  sets surviving q<0.05 per compartment: lining=0 | sub_int=0 | vessel=0 
+
+--- Discovery pain_UP 35-gene signature (secondary) ---
+  sub_int  CAMERA p=0.3787 (Up) | module-score Wilcoxon p=0.5391
+  lining   CAMERA p=0.8564 (Down) | module-score Wilcoxon p=0.8965
+  vessel   CAMERA p=0.003433 (Up) | module-score Wilcoxon p=0.0009046
+
+--- Patient-label permutation, EMT mean-rank (B=2000) ---
+  sub_int  obs=8075 null=5515 (sd 978) one-sided p=0.0005
+  lining   obs=6496 null=5478 (sd 663) one-sided p=0.0635
+  vessel   obs=7303 null=5449 (sd 1089) one-sided p=0.0395
+
+=============================================================
+COMPOSITION — effect size with CI (NOT 'p=0.97 => no confounding')
+=============================================================
+-- sub_int (n=32) --
+   fibroblasts        more med=0.778 less med=0.765 | Hodges-Lehmann diff=+0.002 (95% CI -0.173 to +0.175) | p=0.970
+   macrophages        more med=0.188 less med=0.103 | Hodges-Lehmann diff=+0.019 (95% CI -0.073 to +0.181) | p=0.462
+   endothelial.cells  more med=0.000 less med=0.000 | Hodges-Lehmann diff=-0.000 (95% CI -0.000 to +0.000) | p=1.000
+-- lining (n=32) --
+   fibroblasts        more med=0.329 less med=0.326 | Hodges-Lehmann diff=+0.001 (95% CI -0.107 to +0.125) | p=0.956
+   macrophages        more med=0.547 less med=0.527 | Hodges-Lehmann diff=+0.018 (95% CI -0.126 to +0.151) | p=0.777
+   endothelial.cells  more med=0.000 less med=0.000 | Hodges-Lehmann diff=-0.000 (95% CI -0.000 to +0.000) | p=0.698
+-- vessel (n=31) --
+   fibroblasts        more med=0.615 less med=0.637 | Hodges-Lehmann diff=+0.000 (95% CI -0.242 to +0.230) | p=0.984
+   macrophages        more med=0.095 less med=0.025 | Hodges-Lehmann diff=+0.002 (95% CI -0.049 to +0.106) | p=0.505
+   endothelial.cells  more med=0.142 less med=0.035 | Hodges-Lehmann diff=+0.000 (95% CI -0.070 to +0.143) | p=0.569
+
+NOTE: wide CIs mean the data cannot exclude compositional differences of the
+magnitude shown. Absence of a significant difference is NOT evidence of absence.
+
+Saved: camera_hallmark_family.csv, permutation_emt.csv, discovery_signature.csv
+DONE.

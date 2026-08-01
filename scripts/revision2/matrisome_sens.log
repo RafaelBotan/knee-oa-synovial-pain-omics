@@ -1,0 +1,21 @@
+[1] 3
+NABA sets available:  
+
+EMT in matrix: 169 | of these, NABA core matrisome: 0 | matrisome-associated: 0 | any matrisome: 0
+
+=== HIERARCHICAL SENSITIVITY (same patient-blocked Freedman-Lane permutation) ===
+  full Hallmark EMT                  n=169 | rank=8013 null=5497(sd 1011) | p1=0.00090 p2=0.00190
+  EMT minus NABA core matrisome      n=169 | rank=8013 null=5498(sd 1002) | p1=0.00130 p2=0.00310
+  EMT minus ALL NABA matrisome       n=169 | rank=8013 null=5499(sd 1008) | p1=0.00090 p2=0.00160
+  EMT ∩ core matrisome only        n=0 (too few)
+
+=== residual leading edge after removing ALL matrisome ===
+COL6A2   TPM2    VIM COL5A1  TIMP3  HTRA1  ANPEP  ITGA5  PRRX1 ABI3BP   DAB2 
+  4.10   3.52   3.23   3.08   2.93   2.80   2.76   2.74   2.71   2.71   2.65 
+ ITGB5    FN1 LGALS1  SPARC   FLNA DPYSL3  FSTL1   LRP1 PCOLCE 
+  2.63   2.62   2.62   2.60   2.59   2.58   2.56   2.50   2.49 
+
+(of 169 non-matrisome EMT genes, 123 have positive t)
+
+=== category overlap declared (fixing the ambiguous arithmetic) ===
+  EMT ∩ core: 0 | EMT ∩ associated: 0 | overlap core∩associated within EMT: 0

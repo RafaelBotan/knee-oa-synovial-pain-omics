@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the associated article (and, if relevant, this software)."
-title: "knee-oa-synovial-pain-omics: analysis code for an EMT-like synovial stromal-remodeling transcriptomic axis associated with knee osteoarthritis pain"
-abstract: "Reproducible analysis code for a multi-dataset transcriptomic reanalysis identifying an epithelial-mesenchymal transition (EMT)-like synovial stromal-remodeling axis associated with knee osteoarthritis pain (exploratory discovery with independent spatial corroboration)."
+title: "knee-oa-synovial-pain-omics: analysis code for an EMT-like synovial stromal-remodeling programme associated with knee osteoarthritis pain"
+abstract: "Reproducible analysis code for a multi-dataset transcriptomic reanalysis identifying an epithelial-mesenchymal transition (EMT)-like synovial stromal-remodeling programme associated with knee osteoarthritis pain (exploratory discovery and spatial analysis)."
 type: software
 authors:
   - family-names: "de Paula Ferreira"
@@ -22,8 +22,8 @@ authors:
     affiliation: "Universidade de Brasília"
 license: MIT
 repository-code: "https://github.com/RafaelBotan/knee-oa-synovial-pain-omics"
-version: "v1.0.0"
-date-released: "2026-06-10"
+version: "v2.0.0"
+date-released: "2026-08-01"
 keywords:
   - osteoarthritis
   - knee
@@ -36,7 +36,7 @@ keywords:
   - spatial transcriptomics
 preferred-citation:
   type: article
-  title: "An epithelial–mesenchymal transition-like synovial stromal-remodeling axis associated with knee osteoarthritis pain: exploratory transcriptomic discovery with independent spatial corroboration"
+  title: "An epithelial–mesenchymal transition-like synovial stromal-remodeling programme associated with knee osteoarthritis pain: exploratory transcriptomic discovery and spatial analysis"
   authors:
     - family-names: "de Paula Ferreira"
       given-names: "Diovanni"
@@ -52,4 +52,4 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0002-0224-3765"
   journal: "PLOS ONE"
   year: 2026
-  status: "submitted"
+  status: "under review"

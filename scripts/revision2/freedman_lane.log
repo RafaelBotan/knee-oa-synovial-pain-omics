@@ -1,0 +1,38 @@
+[1] 3
+Age levels: 1,2,3 | nuclei log2 range [0.00, 10.22]
+
+############ universe >=5% : 14600 genes | 50 sets | pain_UP 28 ############
+   sub_int  done | EMT p_one=0.00080 | pain_UP p_one=0.12274
+   lining   done | EMT p_one=0.47663 | pain_UP p_one=0.41798
+   vessel   done | EMT p_one=0.64087 | pain_UP p_one=0.40713
+
+############ universe >=10% : 10997 genes | 50 sets | pain_UP 24 ############
+   sub_int  done | EMT p_one=0.00050 | pain_UP p_one=0.16474
+   lining   done | EMT p_one=0.53217 | pain_UP p_one=0.42913
+   vessel   done | EMT p_one=0.64587 | pain_UP p_one=0.37438
+
+===== ADJUSTED (age + log nuclei), thr=5% : q<0.05 in 0/150 tests =====
+  sub_int  COAGULATION                                  p1=0.00060 q1=0.0600 | p2=0.00130 
+  sub_int  EPITHELIAL_MESENCHYMAL_TRANSITION            p1=0.00080 q1=0.0600 | p2=0.00205 
+  sub_int  KRAS_SIGNALING_UP                            p1=0.00175 q1=0.0875 | p2=0.00410 
+  sub_int  UV_RESPONSE_DN                               p1=0.00355 q1=0.1331 | p2=0.00815 
+  sub_int  MYOGENESIS                                   p1=0.00520 q1=0.1560 | p2=0.01215 
+  sub_int  REACTIVE_OXYGEN_SPECIES_PATHWAY              p1=0.00835 q1=0.1843 | p2=0.01665 
+  sub_int  ANGIOGENESIS                                 p1=0.00860 q1=0.1843 | p2=0.01945 
+  lining   HYPOXIA                                      p1=0.01065 q1=0.1917 | p2=0.02370 
+  >>> EMT: sub_int p1=0.00080 q=0.0600 | lining p1=0.47663 q=0.7634 | vessel p1=0.64087 q=0.8432 
+  >>> discovery pain_UP: sub_int p1=0.12274 q3=0.3682 | lining p1=0.41798 q3=0.4180 | vessel p1=0.40713 q3=0.4180 
+
+===== ADJUSTED (age + log nuclei), thr=10% : q<0.05 in 3/150 tests =====
+  sub_int  EPITHELIAL_MESENCHYMAL_TRANSITION            p1=0.00050 q1=0.0400 | p2=0.00110 <<
+  sub_int  COAGULATION                                  p1=0.00065 q1=0.0400 | p2=0.00170 <<
+  sub_int  MYOGENESIS                                   p1=0.00080 q1=0.0400 | p2=0.00210 <<
+  lining   PEROXISOME                                   p1=0.00270 q1=0.0825 | p2=0.00465 
+  sub_int  UV_RESPONSE_DN                               p1=0.00275 q1=0.0825 | p2=0.00655 
+  sub_int  KRAS_SIGNALING_UP                            p1=0.00520 q1=0.1136 | p2=0.01085 
+  sub_int  TGF_BETA_SIGNALING                           p1=0.00530 q1=0.1136 | p2=0.01125 
+  sub_int  REACTIVE_OXYGEN_SPECIES_PATHWAY              p1=0.00995 q1=0.1866 | p2=0.02450 
+  >>> EMT: sub_int p1=0.00050 q=0.0400 | lining p1=0.53217 q=0.7826 | vessel p1=0.64587 q=0.8352 
+  >>> discovery pain_UP: sub_int p1=0.16474 q3=0.4291 | lining p1=0.42913 q3=0.4291 | vessel p1=0.37438 q3=0.4291 
+
+DONE freedman_lane

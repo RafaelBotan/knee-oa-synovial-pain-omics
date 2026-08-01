@@ -1,0 +1,58 @@
+[1] 3
+invariants OK: 96 ROIs, 32 patients x 3 compartments, Group in {1,2}, no NA
+ROIs with zero nuclei: 1 (HP4_WTA | 007 | Geometric Segment)
+
+POSITIVITY of the age adjustment (patient level):
+        pain
+age_band less more
+       1    0    5
+       2    3    7
+       3   13    4
+-> empty cells mean the age-adjusted contrast extrapolates in that band.
+
+msigdbr 26.1.0 | EMT genes in collection: 200
+
+################ universe >=5% : 14600 genes | EMT 184 ################
+
+-- leave-one-patient-out (adjusted model; worst case = LOWEST mean rank) --
+   sub_int  full=10417 (null centre 7300) | LOO range [9829, 10610] | weakest on dropping patient 210
+            all 32 LOO values above null centre: TRUE
+   vessel   full=6654 (null centre 7300) | LOO range [6102, 7357] | weakest on dropping patient 210
+            all 32 LOO values above null centre: FALSE
+
+-- adjusted EMT score effect (patient bootstrap, NOT gene bootstrap) --
+   sub_int  adjusted diff in EMT score (more-less) = +0.302  [95% CI -0.056, +0.646]  (bootstrap n=4000)
+            unadjusted difference for comparison = +0.305
+   vessel   adjusted diff in EMT score (more-less) = +0.061  [95% CI -0.330, +0.444]  (bootstrap n=4000)
+            unadjusted difference for comparison = +0.256
+
+-- random sets matched on abundance AND detection, EMT genes excluded from pool --
+   strata used: 28 | strata with insufficient pool: 0
+   sub_int  EMT rank=10417 | matched null 7675 (sd 319) z=+8.6 p=0.0005 | match check: abundance 3.485 vs 3.237, detection 0.564 vs 0.549
+   vessel   EMT rank=6654 | matched null 7106 (sd 299) z=-1.5 p=0.9335 | match check: abundance 3.485 vs 3.236, detection 0.564 vs 0.549
+
+################ universe >=10% : 10997 genes | EMT 169 ################
+
+-- leave-one-patient-out (adjusted model; worst case = LOWEST mean rank) --
+   sub_int  full=8013 (null centre 5499) | LOO range [7585, 8173] | weakest on dropping patient 210
+            all 32 LOO values above null centre: TRUE
+   vessel   full=4973 (null centre 5499) | LOO range [4574, 5625] | weakest on dropping patient 210
+            all 32 LOO values above null centre: FALSE
+
+-- adjusted EMT score effect (patient bootstrap, NOT gene bootstrap) --
+   sub_int  adjusted diff in EMT score (more-less) = +0.336  [95% CI -0.061, +0.726]  (bootstrap n=4000)
+            unadjusted difference for comparison = +0.337
+   vessel   adjusted diff in EMT score (more-less) = +0.052  [95% CI -0.381, +0.480]  (bootstrap n=4000)
+            unadjusted difference for comparison = +0.289
+
+-- random sets matched on abundance AND detection, EMT genes excluded from pool --
+   strata used: 29 | strata with insufficient pool: 0
+   sub_int  EMT rank=8013 | matched null 5836 (sd 244) z=+8.9 p=0.0005 | match check: abundance 3.610 vs 3.408, detection 0.608 vs 0.603
+   vessel   EMT rank=4973 | matched null 5308 (sd 232) z=-1.4 p=0.9265 | match check: abundance 3.610 vs 3.409, detection 0.608 vs 0.603
+
+################ SENSITIVITY: excluding the zero-nuclei ROI ################
+   sub_int  n=31 | EMT p_one=0.00625 (empirical two-sided p=0.01415)
+   vessel   n=32 | EMT p_one=0.71126 (empirical two-sided p=0.57837)
+   lining   n=32 | EMT p_one=0.52667 (empirical two-sided p=0.94600)
+
+DONE robustness_fixed

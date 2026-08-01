@@ -1,0 +1,40 @@
+FIGURE 1
+  [ok] legend: 'high vs low pain, n = 10'                             got 10           want 10
+  [ok] legend: 'all 38 DEGs'                                          got 38           want 38
+  [ok] panel A subtitle: '35 up'                                      got 35           want 35
+  [ok] panel A subtitle: '3 down'                                     got 3            want 3
+  [ok] legend: 'EMT the only one of the 50 sets at FDR < 0.05'        got 1            want 1
+  [ok] legend: that one set is EMT                                    got TRUE         want TRUE
+  [ok] legend: 50 Hallmark sets tested                                got 50           want 50
+  [ok] panel C subtitle: 'NES = 1.885'                                got 1.885        want 1.885
+  [ok] panel C subtitle: 'padj = 0.0022'                              got 0.0022       want 0.0022
+
+FIGURE 2
+  [ok] legend: two hypotheses tested                                  got 2            want 2
+  [ok] legend: three compartments                                     got 3            want 3
+  [ok] legend: two detection universes                                got 2            want 2
+  [ok] legend: family of six per detection universe                   got 6            want 6
+  [ok] legend: 'two tests survive Holm'                               got 2            want 2
+  [ok] panel C label 'Holm = 0.010' (>=5%)                            got 0.01         want 0.01
+  [ok] panel C label 'Holm = 0.005' (>=10%)                           got 0.005        want 0.005
+  [ok] Table 2 row: Holm 0.0102 at >=5%                               got 0.0102       want 0.0102
+  [ok] Table 2 row: Holm 0.0054 at >=10%                              got 0.0054       want 0.0054
+  [ok] legend: 'CAMERA computed for the Hallmark family only' (sets are all Hallmark) got TRUE         want TRUE
+  [ok] legend does NOT claim pre-specification (contradicts post-hoc declaration) got TRUE         want TRUE
+  [ok] legend flags the dashed line as NOMINAL, not the inferential threshold got TRUE         want TRUE
+
+FIGURE 3
+  [ok] legend: 'NES = -1.65'                                          got -1.65        want -1.65
+  [ok] legend: 'padj = 0.039'                                         got 0.039        want 0.039
+  [ok] legend: '30 programme genes measurable'                        got 30           want 30
+  [ok] legend: '16 of 30 lower in OA'                                 got 16           want 16
+  [ok] legend: '14 higher'                                            got 14           want 14
+  [ok] legend: 'median difference -0.04'                              got -0.04        want -0.04
+  [ok] legend: 'four genes significant at FDR < 0.05'                 got 4            want 4
+  [ok] legend: '...in both directions' (down)                         got 2            want 2
+  [ok] legend: '...in both directions' (up)                           got 2            want 2
+  [ok] panel C: 'n = 36' OA regions                                   got 36           want 36
+  [ok] panel C: 'rho = -0.56'                                         got -0.56        want -0.56
+  [ok] legend: correlation is inverse                                 got TRUE         want TRUE
+
+=== 33/33 legend claims verified against source data ===
